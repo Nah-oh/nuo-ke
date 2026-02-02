@@ -2,6 +2,7 @@
 import Quickshell
 import QtQuick
 import QtQuick.Layouts
+import Quickshell.Widgets
 
 Scope {
     Variants {
@@ -10,7 +11,7 @@ Scope {
         PanelWindow {
             required property var modelData
             screen: modelData
-            color: '#8CC084'
+            color: '#020122'
 
             anchors {
                 top: true
@@ -27,6 +28,13 @@ Scope {
             WorkspacesIndicator {
                 anchors.left: parent.left
                 anchors.leftMargin: 10
+                anchors.verticalCenter: parent.verticalCenter
+            }
+
+            
+            BgApplications {
+                anchors.right: parent.right
+                anchors.rightMargin: 10
                 anchors.verticalCenter: parent.verticalCenter
             }
         }

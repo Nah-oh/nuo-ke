@@ -1,11 +1,14 @@
 import QtQuick
 import QtQuick.Layouts
+import Quickshell.Hyprland
 
 RowLayout {
+    property var index: 0
     Repeater {
-        model: 5
+        model: Hyprland.workspaces
         Text {
-            text: "1"
+            text: modelData.id
+            color: modelData.active ? "cyan" : "white"
         }
     }
 }
