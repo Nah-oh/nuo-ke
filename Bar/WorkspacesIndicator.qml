@@ -3,11 +3,12 @@ import QtQuick.Layouts
 import Quickshell.Hyprland
 
 RowLayout {
-    property var index: 0
+    readonly property var chineseNumbers: ["一", "二", "三", "四", "五", "六", "七", "八", "九"]
+
     Repeater {
         model: Hyprland.workspaces
         Text {
-            text: modelData.id
+            text: chineseNumbers[modelData.id - 1]
             color: modelData.active ? "cyan" : "white"
         }
     }
