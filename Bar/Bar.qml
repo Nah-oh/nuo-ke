@@ -11,7 +11,7 @@ Scope {
         PanelWindow {
             required property var modelData
             screen: modelData
-            color: '#020122'
+            color: '#d1cdb7'
 
             anchors {
                 top: true
@@ -21,22 +21,24 @@ Scope {
 
           implicitHeight: 30
 
-            ClockWidget {
-                anchors.centerIn: parent
-            }
-
-            WorkspacesIndicator {
+            LeftSide {
                 anchors.left: parent.left
                 anchors.leftMargin: 10
                 anchors.verticalCenter: parent.verticalCenter
             }
 
-            
-            BgApplications {
-                anchors.right: parent.right
-                anchors.rightMargin: 10
+            CenterSide {
+                anchors.centerIn: parent
                 anchors.verticalCenter: parent.verticalCenter
             }
+
+            RightSide {
+                anchors.right: parent.right
+                anchors.rightMargin: 20
+                anchors.verticalCenter: parent.verticalCenter
+            }
+
+            
         }
     }
 }

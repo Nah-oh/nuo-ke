@@ -6,7 +6,11 @@ import QtQuick
 Singleton {
     id: root
     readonly property string time: {
-        Qt.formatDateTime(clock.date, "hh:mm:ss d MMM yyyy")
+        Qt.formatDateTime(clock.date, "hh:mm")
+    }
+
+    readonly property string date: {
+        Qt.formatDateTime(clock.date, "ddd dd MMM")
     }
 
     SystemClock {
